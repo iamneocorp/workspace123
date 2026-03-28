@@ -88,7 +88,8 @@ describe('Week 11 Day 2 - Forms & Component Communication', () => {
 
     test('Week11_Day2__test6_register_renders_create_account_heading',async () => {
         render(<MemoryRouter><Register /></MemoryRouter>);
-        expect(await screen.getAllByText(/Create Account/i)).toBeInTheDocument();
+        // expect(await screen.getAllByText(/Create Account/i)).toBeInTheDocument();
+        expect(screen.getAllByText(/Create Account/i).length).toBeGreaterThan(0);
     });
 
     test('Week11_Day2__test7_register_renders_required_form_fields', async () => {

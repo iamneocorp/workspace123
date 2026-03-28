@@ -91,18 +91,18 @@ import NotificationsPage from '../pages/NotificationPage';
 
 describe('Week 11 Day 1 - State, Events & Conditional UI', () => {
 
-    test('Week11_Day1_test1_shop_renders_filters_heading', () => {
+    test('Week11_Day1_test1_shop_renders_filters_heading', async () => {
         render(<MemoryRouter><Shop /></MemoryRouter>);
-        expect(screen.getByText(/Filters/i)).toBeInTheDocument();
+        expect(await screen.getByText(/Filters/i)).toBeInTheDocument();
     });
 
-    test('Week11_Day1_test2_shop_renders_search_input', () => {
+    test('Week11_Day1_test2_shop_renders_search_input', async() => {
         render(<MemoryRouter><Shop /></MemoryRouter>);
         const searchInput = screen.getByPlaceholderText(/Search by name/i);
         expect(searchInput).toBeInTheDocument();
     });
 
-    test('Week11_Day1_test3_shop_renders_category_select', () => {
+    test('Week11_Day1_test3_shop_renders_category_select', async () => {
         render(<MemoryRouter><Shop /></MemoryRouter>);
         const categorySelect = document.querySelector('select[name="categoryId"]');
         expect(categorySelect).toBeInTheDocument();
@@ -117,23 +117,23 @@ describe('Week 11 Day 1 - State, Events & Conditional UI', () => {
 
     test('Week11_Day1_test5_notifications_renders_filter_buttons', async () => {
         render(<MemoryRouter><NotificationsPage /></MemoryRouter>);
-        await waitFor(() => {
-            expect(screen.getByText(/All/i)).toBeInTheDocument();
-        });
+        // await waitFor(() => {
+            expect(await screen.getByText(/All/i)).toBeInTheDocument();
+        // });
     });
 
     test('Week11_Day1_test6_notifications_renders_unread_filter_button', async () => {
         render(<MemoryRouter><NotificationsPage /></MemoryRouter>);
-        await waitFor(() => {
-            expect(screen.getByText(/Unread/i)).toBeInTheDocument();
-        });
+        // await waitFor(() => {
+            expect( await screen.getByText(/Unread/i)).toBeInTheDocument();
+        // });
     });
 
     test('Week11_Day1_test7_notifications_renders_no_notifications_when_empty', async () => {
         render(<MemoryRouter><NotificationsPage /></MemoryRouter>);
-        await waitFor(() => {
-            expect(screen.getByText(/No Notifications/i)).toBeInTheDocument();
-        });
+        // await waitFor(() => {
+            expect(await screen.getByText(/No Notifications/i)).toBeInTheDocument();
+        // });
     });
 
 });

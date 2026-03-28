@@ -1,0 +1,2737 @@
+  console.error
+    Warning: `ReactDOMTestUtils.act` is deprecated in favor of `React.act`. Import `act` from `react` instead of `react-dom/test-utils`. See https://react.dev/warnings/react-dom-test-utils for more info.
+
+      93 |
+      94 |     test('Week11_Day1_test1_shop_renders_filters_heading', () => {
+    > 95 |         render(<MemoryRouter><Shop /></MemoryRouter>);
+         |               ^
+      96 |         expect(screen.getByText(/Filters/i)).toBeInTheDocument();
+      97 |     });
+      98 |
+
+      at printWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:71:30)
+      at error (node_modules/react-dom/cjs/react-dom-test-utils.development.js:45:7)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1736:7)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week11Day1.test.js:95:15)
+
+  console.error
+    Warning: `ReactDOMTestUtils.act` is deprecated in favor of `React.act`. Import `act` from `react` instead of `react-dom/test-utils`. See https://react.dev/warnings/react-dom-test-utils for more info.
+
+      68 |
+      69 |     test('Week12_Day2__test1_navbar_renders_marketplace_brand', () => {
+    > 70 |         render(
+         |               ^
+      71 |             <MemoryRouter>
+      72 |                 <Navbar />
+      73 |             </MemoryRouter>
+
+      at printWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:71:30)
+      at error (node_modules/react-dom/cjs/react-dom-test-utils.development.js:45:7)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1736:7)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week12Day2.test.js:70:15)
+
+  console.error
+    Warning: `ReactDOMTestUtils.act` is deprecated in favor of `React.act`. Import `act` from `react` instead of `react-dom/test-utils`. See https://react.dev/warnings/react-dom-test-utils for more info.
+
+      119 |
+      120 |     test('Week11_Day3__test1_orderspage_renders_after_effect_runs', async () => {
+    > 121 |         render(<MemoryRouter><OrdersPage /></MemoryRouter>);
+          |               ^
+      122 |         // After useEffect runs and fetches orders (empty array), page should show orders UI
+      123 |         await waitFor(() => {
+      124 |             expect(screen.getByText(/Orders/i)).toBeInTheDocument();
+
+      at printWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:71:30)
+      at error (node_modules/react-dom/cjs/react-dom-test-utils.development.js:45:7)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1736:7)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at src/tests/Week11Day3.test.js:121:15
+      at Generator.call (src/tests/Week11Day3.test.js:2:1)
+      at Generator._invoke [as next] (src/tests/Week11Day3.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week11Day3.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week11Day3.test.js:2:1)
+      at _next (src/tests/Week11Day3.test.js:2:1)
+      at Object.<anonymous> (src/tests/Week11Day3.test.js:2:1)
+
+  console.error
+    Warning: `ReactDOMTestUtils.act` is deprecated in favor of `React.act`. Import `act` from `react` instead of `react-dom/test-utils`. See https://react.dev/warnings/react-dom-test-utils for more info.
+
+      136 |             getCartItemCount: jest.fn(() => 2)
+      137 |         };
+    > 138 |         render(
+          |               ^
+      139 |             <AuthContext.Provider value={authValue}>
+      140 |                 <CartContext.Provider value={cartValue}>
+      141 |                     <MemoryRouter><CartPage /></MemoryRouter>
+
+      at printWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:71:30)
+      at error (node_modules/react-dom/cjs/react-dom-test-utils.development.js:45:7)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1736:7)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week12Day3.test.js:138:15)
+
+  console.error
+    Warning: `ReactDOMTestUtils.act` is deprecated in favor of `React.act`. Import `act` from `react` instead of `react-dom/test-utils`. See https://react.dev/warnings/react-dom-test-utils for more info.
+
+      61 |
+      62 |     test('Week11_Day2__test1_login_renders_welcome_back_heading', () => {
+    > 63 |         render(<MemoryRouter><Login /></MemoryRouter>);
+         |               ^
+      64 |         expect(screen.getByText(/Welcome Back/i)).toBeInTheDocument();
+      65 |     });
+      66 |
+
+      at printWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:71:30)
+      at error (node_modules/react-dom/cjs/react-dom-test-utils.development.js:45:7)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1736:7)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week11Day2.test.js:63:15)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+
+      93 |
+      94 |     test('Week11_Day1_test1_shop_renders_filters_heading', () => {
+    > 95 |         render(<MemoryRouter><Shop /></MemoryRouter>);
+         |               ^
+      96 |         expect(screen.getByText(/Filters/i)).toBeInTheDocument();
+      97 |     });
+      98 |
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:26:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week11Day1.test.js:95:15)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+
+      68 |
+      69 |     test('Week12_Day2__test1_navbar_renders_marketplace_brand', () => {
+    > 70 |         render(
+         |               ^
+      71 |             <MemoryRouter>
+      72 |                 <Navbar />
+      73 |             </MemoryRouter>
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:26:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week12Day2.test.js:70:15)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+
+      119 |
+      120 |     test('Week11_Day3__test1_orderspage_renders_after_effect_runs', async () => {
+    > 121 |         render(<MemoryRouter><OrdersPage /></MemoryRouter>);
+          |               ^
+      122 |         // After useEffect runs and fetches orders (empty array), page should show orders UI
+      123 |         await waitFor(() => {
+      124 |             expect(screen.getByText(/Orders/i)).toBeInTheDocument();
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:26:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at src/tests/Week11Day3.test.js:121:15
+      at Generator.call (src/tests/Week11Day3.test.js:2:1)
+      at Generator._invoke [as next] (src/tests/Week11Day3.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week11Day3.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week11Day3.test.js:2:1)
+      at _next (src/tests/Week11Day3.test.js:2:1)
+      at Object.<anonymous> (src/tests/Week11Day3.test.js:2:1)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+      68 |
+      69 |     test('Week12_Day2__test1_navbar_renders_marketplace_brand', () => {
+    > 70 |         render(
+         |               ^
+      71 |             <MemoryRouter>
+      72 |                 <Navbar />
+      73 |             </MemoryRouter>
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:37:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week12Day2.test.js:70:15)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+      119 |
+      120 |     test('Week11_Day3__test1_orderspage_renders_after_effect_runs', async () => {
+    > 121 |         render(<MemoryRouter><OrdersPage /></MemoryRouter>);
+          |               ^
+      122 |         // After useEffect runs and fetches orders (empty array), page should show orders UI
+      123 |         await waitFor(() => {
+      124 |             expect(screen.getByText(/Orders/i)).toBeInTheDocument();
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:37:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at src/tests/Week11Day3.test.js:121:15
+      at Generator.call (src/tests/Week11Day3.test.js:2:1)
+      at Generator._invoke [as next] (src/tests/Week11Day3.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week11Day3.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week11Day3.test.js:2:1)
+      at _next (src/tests/Week11Day3.test.js:2:1)
+      at Object.<anonymous> (src/tests/Week11Day3.test.js:2:1)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+      93 |
+      94 |     test('Week11_Day1_test1_shop_renders_filters_heading', () => {
+    > 95 |         render(<MemoryRouter><Shop /></MemoryRouter>);
+         |               ^
+      96 |         expect(screen.getByText(/Filters/i)).toBeInTheDocument();
+      97 |     });
+      98 |
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:37:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week11Day1.test.js:95:15)
+
+  console.error
+    Warning: `ReactDOMTestUtils.act` is deprecated in favor of `React.act`. Import `act` from `react` instead of `react-dom/test-utils`. See https://react.dev/warnings/react-dom-test-utils for more info.
+
+      79 |
+      80 |     test('Week10_Day5_test1_home_renders_welcome_heading', async () => {
+    > 81 |         render(<MemoryRouter><Home /></MemoryRouter>);
+         |               ^
+      82 |         // await waitFor(() => {
+      83 |             expect(await screen.findByText('Welcome to MarketPlace')).toBeInTheDocument();
+      84 |         // });
+
+      at printWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:71:30)
+      at error (node_modules/react-dom/cjs/react-dom-test-utils.development.js:45:7)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1736:7)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at src/tests/Week10Day5.test.js:81:15
+      at Generator.call (src/tests/Week10Day5.test.js:2:1)
+      at Generator._invoke [as next] (src/tests/Week10Day5.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week10Day5.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week10Day5.test.js:2:1)
+      at _next (src/tests/Week10Day5.test.js:2:1)
+      at Object.<anonymous> (src/tests/Week10Day5.test.js:2:1)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+
+      136 |             getCartItemCount: jest.fn(() => 2)
+      137 |         };
+    > 138 |         render(
+          |               ^
+      139 |             <AuthContext.Provider value={authValue}>
+      140 |                 <CartContext.Provider value={cartValue}>
+      141 |                     <MemoryRouter><CartPage /></MemoryRouter>
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:26:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week12Day3.test.js:138:15)
+
+  console.log
+    []
+
+      at log (src/pages/OrdersPage.jsx:34:21)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+      136 |             getCartItemCount: jest.fn(() => 2)
+      137 |         };
+    > 138 |         render(
+          |               ^
+      139 |             <AuthContext.Provider value={authValue}>
+      140 |                 <CartContext.Provider value={cartValue}>
+      141 |                     <MemoryRouter><CartPage /></MemoryRouter>
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:37:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week12Day3.test.js:138:15)
+
+  console.error
+    Warning: `ReactDOMTestUtils.act` is deprecated in favor of `React.act`. Import `act` from `react` instead of `react-dom/test-utils`. See https://react.dev/warnings/react-dom-test-utils for more info.
+
+      74 |
+      75 |     test('Week12_Day4__test1_login_renders_register_link_for_new_users', () => {
+    > 76 |         render(<MemoryRouter><Login /></MemoryRouter>);
+         |               ^
+      77 |         expect(screen.getByText(/Register here/i)).toBeInTheDocument();
+      78 |     });
+      79 |
+
+      at printWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:71:30)
+      at error (node_modules/react-dom/cjs/react-dom-test-utils.development.js:45:7)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1736:7)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week12Day4.test.js:76:15)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      37 |         try {
+      38 |             const data = await categoryService.getAllCategories();
+    > 39 |             setCategories(data);
+         |             ^
+      40 |         } catch (error) {
+      41 |             console.error('Failed to fetch categories:', error);
+      42 |         }
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setCategories (src/pages/Shop.jsx:39:13)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      72 |                 // Use paginated endpoint
+      73 |                 const response = await productService.getProducts(currentPage, pageSize);
+    > 74 |                 setProducts(response.data || response);
+         |                 ^
+      75 |                 setTotalProducts(response.totalCount || response.data?.length || 0);
+      76 |             }
+      77 |         } catch (error) {
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setProducts (src/pages/Shop.jsx:74:17)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      73 |                 const response = await productService.getProducts(currentPage, pageSize);
+      74 |                 setProducts(response.data || response);
+    > 75 |                 setTotalProducts(response.totalCount || response.data?.length || 0);
+         |                 ^
+      76 |             }
+      77 |         } catch (error) {
+      78 |             console.error('Failed to fetch products:', error);
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setTotalProducts (src/pages/Shop.jsx:75:17)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+
+      61 |
+      62 |     test('Week11_Day2__test1_login_renders_welcome_back_heading', () => {
+    > 63 |         render(<MemoryRouter><Login /></MemoryRouter>);
+         |               ^
+      64 |         expect(screen.getByText(/Welcome Back/i)).toBeInTheDocument();
+      65 |     });
+      66 |
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:26:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week11Day2.test.js:63:15)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      79 |             setProducts([]);
+      80 |         } finally {
+    > 81 |             setLoading(false);
+         |             ^
+      82 |         }
+      83 |     };
+      84 |
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setLoading (src/pages/Shop.jsx:81:13)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+
+      79 |
+      80 |     test('Week10_Day5_test1_home_renders_welcome_heading', async () => {
+    > 81 |         render(<MemoryRouter><Home /></MemoryRouter>);
+         |               ^
+      82 |         // await waitFor(() => {
+      83 |             expect(await screen.findByText('Welcome to MarketPlace')).toBeInTheDocument();
+      84 |         // });
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:26:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at src/tests/Week10Day5.test.js:81:15
+      at Generator.call (src/tests/Week10Day5.test.js:2:1)
+      at Generator._invoke [as next] (src/tests/Week10Day5.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week10Day5.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week10Day5.test.js:2:1)
+      at _next (src/tests/Week10Day5.test.js:2:1)
+      at Object.<anonymous> (src/tests/Week10Day5.test.js:2:1)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+      61 |
+      62 |     test('Week11_Day2__test1_login_renders_welcome_back_heading', () => {
+    > 63 |         render(<MemoryRouter><Login /></MemoryRouter>);
+         |               ^
+      64 |         expect(screen.getByText(/Welcome Back/i)).toBeInTheDocument();
+      65 |     });
+      66 |
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:37:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week11Day2.test.js:63:15)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+      79 |
+      80 |     test('Week10_Day5_test1_home_renders_welcome_heading', async () => {
+    > 81 |         render(<MemoryRouter><Home /></MemoryRouter>);
+         |               ^
+      82 |         // await waitFor(() => {
+      83 |             expect(await screen.findByText('Welcome to MarketPlace')).toBeInTheDocument();
+      84 |         // });
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:37:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at src/tests/Week10Day5.test.js:81:15
+      at Generator.call (src/tests/Week10Day5.test.js:2:1)
+      at Generator._invoke [as next] (src/tests/Week10Day5.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week10Day5.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week10Day5.test.js:2:1)
+      at _next (src/tests/Week10Day5.test.js:2:1)
+      at Object.<anonymous> (src/tests/Week10Day5.test.js:2:1)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      37 |         try {
+      38 |             const data = await categoryService.getAllCategories();
+    > 39 |             setCategories(data);
+         |             ^
+      40 |         } catch (error) {
+      41 |             console.error('Failed to fetch categories:', error);
+      42 |         }
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setCategories (src/pages/Shop.jsx:39:13)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+
+      74 |
+      75 |     test('Week12_Day4__test1_login_renders_register_link_for_new_users', () => {
+    > 76 |         render(<MemoryRouter><Login /></MemoryRouter>);
+         |               ^
+      77 |         expect(screen.getByText(/Register here/i)).toBeInTheDocument();
+      78 |     });
+      79 |
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:26:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week12Day4.test.js:76:15)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      72 |                 // Use paginated endpoint
+      73 |                 const response = await productService.getProducts(currentPage, pageSize);
+    > 74 |                 setProducts(response.data || response);
+         |                 ^
+      75 |                 setTotalProducts(response.totalCount || response.data?.length || 0);
+      76 |             }
+      77 |         } catch (error) {
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setProducts (src/pages/Shop.jsx:74:17)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      73 |                 const response = await productService.getProducts(currentPage, pageSize);
+      74 |                 setProducts(response.data || response);
+    > 75 |                 setTotalProducts(response.totalCount || response.data?.length || 0);
+         |                 ^
+      76 |             }
+      77 |         } catch (error) {
+      78 |             console.error('Failed to fetch products:', error);
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setTotalProducts (src/pages/Shop.jsx:75:17)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.log
+    [
+      {
+        id: 1,
+        totalAmount: 150,
+        status: 'PENDING',
+        createdAt: '2024-01-01',
+        orderItems: []
+      }
+    ]
+
+      at log (src/pages/OrdersPage.jsx:34:21)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+      74 |
+      75 |     test('Week12_Day4__test1_login_renders_register_link_for_new_users', () => {
+    > 76 |         render(<MemoryRouter><Login /></MemoryRouter>);
+         |               ^
+      77 |         expect(screen.getByText(/Register here/i)).toBeInTheDocument();
+      78 |     });
+      79 |
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:37:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week12Day4.test.js:76:15)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      79 |             setProducts([]);
+      80 |         } finally {
+    > 81 |             setLoading(false);
+         |             ^
+      82 |         }
+      83 |     };
+      84 |
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setLoading (src/pages/Shop.jsx:81:13)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      37 |         try {
+      38 |             const data = await categoryService.getAllCategories();
+    > 39 |             setCategories(data);
+         |             ^
+      40 |         } catch (error) {
+      41 |             console.error('Failed to fetch categories:', error);
+      42 |         }
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setCategories (src/pages/Shop.jsx:39:13)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      72 |                 // Use paginated endpoint
+      73 |                 const response = await productService.getProducts(currentPage, pageSize);
+    > 74 |                 setProducts(response.data || response);
+         |                 ^
+      75 |                 setTotalProducts(response.totalCount || response.data?.length || 0);
+      76 |             }
+      77 |         } catch (error) {
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setProducts (src/pages/Shop.jsx:74:17)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      73 |                 const response = await productService.getProducts(currentPage, pageSize);
+      74 |                 setProducts(response.data || response);
+    > 75 |                 setTotalProducts(response.totalCount || response.data?.length || 0);
+         |                 ^
+      76 |             }
+      77 |         } catch (error) {
+      78 |             console.error('Failed to fetch products:', error);
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setTotalProducts (src/pages/Shop.jsx:75:17)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      79 |             setProducts([]);
+      80 |         } finally {
+    > 81 |             setLoading(false);
+         |             ^
+      82 |         }
+      83 |     };
+      84 |
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setLoading (src/pages/Shop.jsx:81:13)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      37 |         try {
+      38 |             const data = await categoryService.getAllCategories();
+    > 39 |             setCategories(data);
+         |             ^
+      40 |         } catch (error) {
+      41 |             console.error('Failed to fetch categories:', error);
+      42 |         }
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setCategories (src/pages/Shop.jsx:39:13)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      72 |                 // Use paginated endpoint
+      73 |                 const response = await productService.getProducts(currentPage, pageSize);
+    > 74 |                 setProducts(response.data || response);
+         |                 ^
+      75 |                 setTotalProducts(response.totalCount || response.data?.length || 0);
+      76 |             }
+      77 |         } catch (error) {
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setProducts (src/pages/Shop.jsx:74:17)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      73 |                 const response = await productService.getProducts(currentPage, pageSize);
+      74 |                 setProducts(response.data || response);
+    > 75 |                 setTotalProducts(response.totalCount || response.data?.length || 0);
+         |                 ^
+      76 |             }
+      77 |         } catch (error) {
+      78 |             console.error('Failed to fetch products:', error);
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setTotalProducts (src/pages/Shop.jsx:75:17)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      79 |             setProducts([]);
+      80 |         } finally {
+    > 81 |             setLoading(false);
+         |             ^
+      82 |         }
+      83 |     };
+      84 |
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setLoading (src/pages/Shop.jsx:81:13)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      62 |                 } else {
+      63 |                     data = await productService.searchProducts(searchFilters);
+    > 64 |                     setTotalProducts(data.length);
+         |                     ^
+      65 |                 }
+      66 |
+      67 |                 // Manual pagination for search results
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setTotalProducts (src/pages/Shop.jsx:64:21)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      68 |                 const startIdx = (currentPage - 1) * pageSize;
+      69 |                 const endIdx = startIdx + pageSize;
+    > 70 |                 setProducts(data.slice(startIdx, endIdx));
+         |                 ^
+      71 |             } else {
+      72 |                 // Use paginated endpoint
+      73 |                 const response = await productService.getProducts(currentPage, pageSize);
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setProducts (src/pages/Shop.jsx:70:17)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+  console.error
+    Warning: An update to Shop inside a test was not wrapped in act(...).
+    
+    When testing, code that causes React state updates should be wrapped into act(...):
+    
+    act(() => {
+      /* fire events that update state */
+    });
+    /* assert on the output */
+    
+    This ensures that you're testing the behavior the user would see in the browser. Learn more at https://reactjs.org/link/wrap-tests-with-act
+        at Shop (/home/coder/project/workspace/reactapp/src/pages/Shop.jsx:9:60)
+        at basenameProp (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:421:13)
+        at basename (/home/coder/project/workspace/reactapp/node_modules/react-router/lib/components.tsx:225:3)
+
+      79 |             setProducts([]);
+      80 |         } finally {
+    > 81 |             setLoading(false);
+         |             ^
+      82 |         }
+      83 |     };
+      84 |
+
+      at printWarning (node_modules/react-dom/cjs/react-dom.development.js:86:30)
+      at error (node_modules/react-dom/cjs/react-dom.development.js:60:7)
+      at warnIfUpdatesNotWrappedWithActDEV (node_modules/react-dom/cjs/react-dom.development.js:27628:9)
+      at scheduleUpdateOnFiber (node_modules/react-dom/cjs/react-dom.development.js:25547:5)
+      at dispatchSetState (node_modules/react-dom/cjs/react-dom.development.js:16708:7)
+      at setLoading (src/pages/Shop.jsx:81:13)
+      at Generator.call (src/pages/Shop.jsx:2:1)
+      at Generator._invoke [as next] (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+      at asyncGeneratorStep (src/pages/Shop.jsx:2:1)
+
+PASS src/tests/Week10Day5.test.js (5.115 s)
+  Week 10 Day 5 - React Foundations
+    ✓ Week10_Day5_test1_home_renders_welcome_heading (397 ms)
+    ✓ Week10_Day5_test2_home_renders_start_shopping_link (9 ms)
+    ✓ Week10_Day5_test3_home_renders_become_seller_link (85 ms)
+    ✓ Week10_Day5_test4_home_renders_free_shipping_feature (88 ms)
+    ✓ Week10_Day5_test5_home_renders_secure_payment_feature (10 ms)
+    ✓ Week10_Day5_test6_productcard_renders_product_name (6 ms)
+    ✓ Week10_Day5_test7_productcard_renders_formatted_price (5 ms)
+
+  console.error
+    Failed to fetch notifications: TypeError: _notificationService.notificationService.getUnreadNotifications is not a function
+        at getUnreadNotifications (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:30:37)
+        at Generator.call (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1)
+        at Generator._invoke [as next] (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1)
+        at asyncGeneratorStep (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1)
+        at asyncGeneratorStep (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1)
+        at _next (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1)
+        at new Promise (<anonymous>)
+        at /home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1
+        at apply (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:24:29)
+        at fetchNotifications (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:17:13)
+        at commitHookEffectListMount (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+        at commitPassiveMountOnFiber (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+        at commitPassiveMountEffects_complete (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+        at commitPassiveMountEffects_begin (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+        at commitPassiveMountEffects (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+        at flushPassiveEffectsImpl (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+        at flushPassiveEffects (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+        at /home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:26808:9
+        at flushActQueue (/home/coder/project/workspace/reactapp/node_modules/react/cjs/react.development.js:2667:24)
+        at act (/home/coder/project/workspace/reactapp/node_modules/react/cjs/react.development.js:2582:11)
+        at actWithWarning (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+        at /home/coder/project/workspace/reactapp/node_modules/@testing-library/react/dist/act-compat.js:63:25
+        at renderRoot (/home/coder/project/workspace/reactapp/node_modules/@testing-library/react/dist/pure.js:159:26)
+        at render (/home/coder/project/workspace/reactapp/node_modules/@testing-library/react/dist/pure.js:246:10)
+        at Object.<anonymous> (/home/coder/project/workspace/reactapp/src/tests/Week12Day2.test.js:110:15)
+        at Promise.then.completed (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/utils.js:298:28)
+        at new Promise (<anonymous>)
+        at callAsyncCircusFn (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/utils.js:231:10)
+        at _callCircusTest (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/run.js:316:40)
+        at processTicksAndRejections (node:internal/process/task_queues:95:5)
+        at _runTest (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/run.js:252:3)
+        at _runTestsForDescribeBlock (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/run.js:126:9)
+        at _runTestsForDescribeBlock (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/run.js:121:9)
+        at run (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/run.js:71:3)
+        at runAndTransformResultsToJestFormat (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+        at jestAdapter (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+        at runTestInternal (/home/coder/project/workspace/reactapp/node_modules/jest-runner/build/runTest.js:367:16)
+        at runTest (/home/coder/project/workspace/reactapp/node_modules/jest-runner/build/runTest.js:444:34)
+        at Object.worker (/home/coder/project/workspace/reactapp/node_modules/jest-runner/build/testWorker.js:106:12)
+
+      34 |             setUnreadCount(unreadNotifs.length);
+      35 |         } catch (error) {
+    > 36 |             console.error('Failed to fetch notifications:', error);
+         |                     ^
+      37 |         }
+      38 |     };
+      39 |
+
+      at error (src/components/common/NotificationBell.jsx:36:21)
+      at Generator.call (src/components/common/NotificationBell.jsx:2:1)
+      at Generator._invoke [as next] (src/components/common/NotificationBell.jsx:2:1)
+      at asyncGeneratorStep (src/components/common/NotificationBell.jsx:2:1)
+      at asyncGeneratorStep (src/components/common/NotificationBell.jsx:2:1)
+      at _next (src/components/common/NotificationBell.jsx:2:1)
+      at src/components/common/NotificationBell.jsx:2:1
+      at apply (src/components/common/NotificationBell.jsx:24:29)
+      at fetchNotifications (src/components/common/NotificationBell.jsx:17:13)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week12Day2.test.js:110:15)
+
+  console.error
+    Failed to fetch notifications: TypeError: _notificationService.notificationService.getUnreadNotifications is not a function
+        at getUnreadNotifications (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:30:37)
+        at Generator.call (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1)
+        at Generator._invoke [as next] (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1)
+        at asyncGeneratorStep (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1)
+        at asyncGeneratorStep (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1)
+        at _next (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1)
+        at new Promise (<anonymous>)
+        at /home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1
+        at apply (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:24:29)
+        at fetchNotifications (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:17:13)
+        at commitHookEffectListMount (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+        at commitPassiveMountOnFiber (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+        at commitPassiveMountEffects_complete (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+        at commitPassiveMountEffects_begin (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+        at commitPassiveMountEffects (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+        at flushPassiveEffectsImpl (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+        at flushPassiveEffects (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+        at /home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:26808:9
+        at flushActQueue (/home/coder/project/workspace/reactapp/node_modules/react/cjs/react.development.js:2667:24)
+        at act (/home/coder/project/workspace/reactapp/node_modules/react/cjs/react.development.js:2582:11)
+        at actWithWarning (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+        at /home/coder/project/workspace/reactapp/node_modules/@testing-library/react/dist/act-compat.js:63:25
+        at renderRoot (/home/coder/project/workspace/reactapp/node_modules/@testing-library/react/dist/pure.js:159:26)
+        at render (/home/coder/project/workspace/reactapp/node_modules/@testing-library/react/dist/pure.js:246:10)
+        at Object.<anonymous> (/home/coder/project/workspace/reactapp/src/tests/Week12Day2.test.js:138:15)
+        at Promise.then.completed (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/utils.js:298:28)
+        at new Promise (<anonymous>)
+        at callAsyncCircusFn (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/utils.js:231:10)
+        at _callCircusTest (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/run.js:316:40)
+        at processTicksAndRejections (node:internal/process/task_queues:95:5)
+        at _runTest (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/run.js:252:3)
+        at _runTestsForDescribeBlock (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/run.js:126:9)
+        at _runTestsForDescribeBlock (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/run.js:121:9)
+        at run (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/run.js:71:3)
+        at runAndTransformResultsToJestFormat (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+        at jestAdapter (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+        at runTestInternal (/home/coder/project/workspace/reactapp/node_modules/jest-runner/build/runTest.js:367:16)
+        at runTest (/home/coder/project/workspace/reactapp/node_modules/jest-runner/build/runTest.js:444:34)
+        at Object.worker (/home/coder/project/workspace/reactapp/node_modules/jest-runner/build/testWorker.js:106:12)
+
+      34 |             setUnreadCount(unreadNotifs.length);
+      35 |         } catch (error) {
+    > 36 |             console.error('Failed to fetch notifications:', error);
+         |                     ^
+      37 |         }
+      38 |     };
+      39 |
+
+      at error (src/components/common/NotificationBell.jsx:36:21)
+      at Generator.call (src/components/common/NotificationBell.jsx:2:1)
+      at Generator._invoke [as next] (src/components/common/NotificationBell.jsx:2:1)
+      at asyncGeneratorStep (src/components/common/NotificationBell.jsx:2:1)
+      at asyncGeneratorStep (src/components/common/NotificationBell.jsx:2:1)
+      at _next (src/components/common/NotificationBell.jsx:2:1)
+      at src/components/common/NotificationBell.jsx:2:1
+      at apply (src/components/common/NotificationBell.jsx:24:29)
+      at fetchNotifications (src/components/common/NotificationBell.jsx:17:13)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week12Day2.test.js:138:15)
+
+FAIL src/tests/Week11Day2.test.js (5.408 s)
+  Week 11 Day 2 - Forms & Component Communication
+    ✓ Week11_Day2__test1_login_renders_welcome_back_heading (409 ms)
+    ✓ Week11_Day2__test2_login_renders_username_label (75 ms)
+    ✓ Week11_Day2__test3_login_renders_password_label (9 ms)
+    ✓ Week11_Day2__test4_login_renders_submit_button (187 ms)
+    ✓ Week11_Day2__test5_login_username_input_is_controlled (12 ms)
+    ✕ Week11_Day2__test6_register_renders_create_account_heading (88 ms)
+    ✓ Week11_Day2__test7_register_renders_required_form_fields (10 ms)
+
+  ● Week 11 Day 2 - Forms & Component Communication › Week11_Day2__test6_register_renders_create_account_heading
+
+    TestingLibraryElementError: Found multiple elements with the text: /Create Account/i
+
+    Here are the matching elements:
+
+    Ignored nodes: comments, script, style
+    [36m<h2>[39m
+      [0m🚀 Create Account[0m
+    [36m</h2>[39m
+
+    Ignored nodes: comments, script, style
+    [36m<button[39m
+      [33mclass[39m=[32m"btn btn-primary btn-block"[39m
+      [33mtype[39m=[32m"submit"[39m
+    [36m>[39m
+      [0mCreate Account[0m
+    [36m</button>[39m
+
+    (If this is intentional, then use the `*AllBy*` variant of the query (like `queryAllByText`, `getAllByText`, or `findAllByText`)).
+
+    Ignored nodes: comments, script, style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"auth-container"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"auth-card glass"[39m
+            [33mstyle[39m=[32m"max-width: 600px;"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"auth-header"[39m
+            [36m>[39m
+              [36m<h2>[39m
+                [0m🚀 Create Account[0m
+              [36m</h2>[39m
+              [36m<p>[39m
+                [0mJoin our marketplace today[0m
+              [36m</p>[39m
+            [36m</div>[39m
+            [36m<form[39m
+              [33mclass[39m=[32m"auth-form"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"form-row"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"form-group"[39m
+                [36m>[39m
+                  [36m<label[39m
+                    [33mclass[39m=[32m"form-label"[39m
+                  [36m>[39m
+                    [0mFirst Name *[0m
+                  [36m</label>[39m
+                  [36m<input[39m
+                    [33mclass[39m=[32m"form-control"[39m
+                    [33mname[39m=[32m"firstName"[39m
+                    [33mplaceholder[39m=[32m"John"[39m
+                    [33mrequired[39m=[32m""[39m
+                    [33mtype[39m=[32m"text"[39m
+                    [33mvalue[39m=[32m""[39m
+                  [36m/>[39m
+                [36m</div>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"form-group"[39m
+                [36m>[39m
+                  [36m<label[39m
+                    [33mclass[39m=[32m"form-label"[39m
+                  [36m>[39m
+                    [0mLast Name *[0m
+                  [36m</label>[39m
+                  [36m<input[39m
+                    [33mclass[39m=[32m"form-control"[39m
+                    [33mname[39m=[32m"lastName"[39m
+                    [33mplaceholder[39m=[32m"Doe"[39m
+                    [33mrequired[39m=[32m""[39m
+                    [33mtype[39m=[32m"text"[39m
+                    [33mvalue[39m=[32m""[39m
+                  [36m/>[39m
+                [36m</div>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"form-group"[39m
+              [36m>[39m
+                [36m<label[39m
+                  [33mclass[39m=[32m"form-label"[39m
+                [36m>[39m
+                  [0mUsername *[0m
+                [36m</label>[39m
+                [36m<input[39m
+                  [33mclass[39m=[32m"form-control"[39m
+                  [33mmaxlength[39m=[32m"50"[39m
+                  [33mminlength[39m=[32m"3"[39m
+                  [33mname[39m=[32m"username"[39m
+                  [33mplaceholder[39m=[32m"johndoe"[39m
+                  [33mrequired[39m=[32m""[39m
+                  [33mtype[39m=[32m"text"[39m
+                  [33mvalue[39m=[32m""[39m
+                [36m/>[39m
+                [36m<small>[39m
+                  [0m3-50 characters[0m
+                [36m</small>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"form-group"[39m
+              [36m>[39m
+                [36m<label[39m
+                  [33mclass[39m=[32m"form-label"[39m
+                [36m>[39m
+                  [0mEmail *[0m
+                [36m</label>[39m
+                [36m<input[39m
+                  [33mclass[39m=[32m"form-control"[39m
+                  [33mname[39m=[32m"email"[39m
+                  [33mplaceholder[39m=[32m"john@example.com"[39m
+                  [33mrequired[39m=[32m""[39m
+                  [33mtype[39m=[32m"email"[39m
+                  [33mvalue[39m=[32m""[39m
+                [36m/>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"form-group"[39m
+              [36m>[39m
+                [36m<label[39m
+                  [33mclass[39m=[32m"form-label"[39m
+                [36m>[39m
+                  [0mPhone[0m
+                [36m</label>[39m
+                [36m<input[39m
+                  [33mclass[39m=[32m"form-control"[39m
+                  [33mname[39m=[32m"phone"[39m
+                  [33mplaceholder[39m=[32m"+1234567890"[39m
+                  [33mtype[39m=[32m"tel"[39m
+                  [33mvalue[39m=[32m""[39m
+                [36m/>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"form-group"[39m
+              [36m>[39m
+                [36m<label[39m
+                  [33mclass[39m=[32m"form-label"[39m
+                [36m>[39m
+                  [0mI want to register as[0m
+                [36m</label>[39m
+                [36m<select[39m
+                  [33mclass[39m=[32m"form-control"[39m
+                  [33mname[39m=[32m"role"[39m
+                [36m>[39m
+                  [36m<option[39m
+                    [33mvalue[39m=[32m"2"[39m
+                  [36m>[39m
+                    [0mCustomer[0m
+                  [36m</option>[39m
+                  [36m<option[39m
+                    [33mvalue[39m=[32m"1"[39m
+                  [36m>[39m
+                    [0mSeller[0m
+                  [36m</option>[39m
+                [36m</select>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"form-row"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"form-group"[39m
+                [36m>[39m
+                  [36m<label[39m
+                    [33mclass[39m=[32m"form-label"[39m
+                  [36m>[39m
+                    [0mPassword *[0m
+                  [36m</label>[39m
+                  [36m<input[39m
+                    [33mclass[39m=[32m"form-control"[39m
+                    [33mminlength[39m=[32m"6"[39m
+                    [33mname[39m=[32m"password"[39m
+                    [33mplaceholder[39m=[32m"Min 6 characters"[39m
+                    [33mrequired[39m=[32m""[39m
+                    [33mtype[39m=[32m"password"[39m
+                    [33mvalue[39m=[32m""[39m
+                  [36m/>[39m
+                [36m</div>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"form-group"[39m
+                [36m>[39m
+                  [36m<label[39m
+                    [33mclass[39m=[32m"form-label"[39m
+                  [36m>[39m
+                    [0mConfirm Password *[0m
+                  [36m</label>[39m
+                  [36m<input[39m
+                    [33mclass[39m=[32m"form-control"[39m
+                    [33mname[39m=[32m"confirmPassword"[39m
+                    [33mplaceholder[39m=[32m"Re-enter password"[39m
+                    [33mrequired[39m=[32m""[39m
+                    [33mtype[39m=[32m"password"[39m
+                    [33mvalue[39m=[32m""[39m
+                  [36m/>[39m
+                [36m</div>[39m
+              [36m</div>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn btn-primary btn-block"[39m
+                [33mtype[39m=[32m"submit"[39m
+              [36m>[39m
+                [0mCreate Account[0m
+              [36m</button>[39m
+            [36m</form>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"auth-footer"[39m
+            [36m>[39m
+              [36m<p>[39m
+                [0mAlready have an account? [0m
+                [36m<a[39m
+                  [33mclass[39m=[32m"auth-link"[39m
+                  [33mhref[39m=[32m"/login"[39m
+                [36m>[39m
+                  [0mLogin here[0m
+                [36m</a>[39m
+              [36m</p>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</body>[39m
+
+      89 |     test('Week11_Day2__test6_register_renders_create_account_heading', () => {
+      90 |         render(<MemoryRouter><Register /></MemoryRouter>);
+    > 91 |         expect(screen.getByText(/Create Account/i)).toBeInTheDocument();
+         |                       ^
+      92 |     });
+      93 |
+      94 |     test('Week11_Day2__test7_register_renders_required_form_fields', () => {
+
+      at Object.getElementError (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/config.js:37:19)
+      at getElementError (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:20:35)
+      at getMultipleElementsFoundError (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:23:10)
+      at node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:55:13
+      at node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+      at Object.getByText (src/tests/Week11Day2.test.js:91:23)
+
+FAIL src/tests/Week11Day1.test.js (5.493 s)
+  Week 11 Day 1 - State, Events & Conditional UI
+    ✕ Week11_Day1_test1_shop_renders_filters_heading (607 ms)
+    ✓ Week11_Day1_test2_shop_renders_search_input (97 ms)
+    ✓ Week11_Day1_test3_shop_renders_category_select (93 ms)
+    ✓ Week11_Day1_test4_shop_search_input_updates_on_change (107 ms)
+    ✓ Week11_Day1_test5_notifications_renders_filter_buttons (77 ms)
+    ✓ Week11_Day1_test6_notifications_renders_unread_filter_button (5 ms)
+    ✓ Week11_Day1_test7_notifications_renders_no_notifications_when_empty (16 ms)
+
+  ● Week 11 Day 1 - State, Events & Conditional UI › Week11_Day1_test1_shop_renders_filters_heading
+
+    TestingLibraryElementError: Found multiple elements with the text: /Filters/i
+
+    Here are the matching elements:
+
+    Ignored nodes: comments, script, style
+    [36m<h3[39m
+      [33mclass[39m=[32m"filter-title"[39m
+    [36m>[39m
+      [0m🔍 Filters[0m
+    [36m</h3>[39m
+
+    Ignored nodes: comments, script, style
+    [36m<button[39m
+      [33mclass[39m=[32m"btn btn-primary btn-block"[39m
+      [33mtype[39m=[32m"submit"[39m
+    [36m>[39m
+      [0mApply Filters[0m
+    [36m</button>[39m
+
+    Ignored nodes: comments, script, style
+    [36m<button[39m
+      [33mclass[39m=[32m"btn btn-secondary btn-block"[39m
+      [33mtype[39m=[32m"button"[39m
+    [36m>[39m
+      [0mClear Filters[0m
+    [36m</button>[39m
+
+    (If this is intentional, then use the `*AllBy*` variant of the query (like `queryAllByText`, `getAllByText`, or `findAllByText`)).
+
+    Ignored nodes: comments, script, style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"shop-page"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"shop-container"[39m
+          [36m>[39m
+            [36m<aside[39m
+              [33mclass[39m=[32m"shop-sidebar glass"[39m
+            [36m>[39m
+              [36m<h3[39m
+                [33mclass[39m=[32m"filter-title"[39m
+              [36m>[39m
+                [0m🔍 Filters[0m
+              [36m</h3>[39m
+              [36m<form[39m
+                [33mclass[39m=[32m"filters-form"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"filter-group"[39m
+                [36m>[39m
+                  [36m<label[39m
+                    [33mclass[39m=[32m"filter-label"[39m
+                  [36m>[39m
+                    [0mSearch Products[0m
+                  [36m</label>[39m
+                  [36m<input[39m
+                    [33mclass[39m=[32m"form-control"[39m
+                    [33mname[39m=[32m"name"[39m
+                    [33mplaceholder[39m=[32m"Search by name..."[39m
+                    [33mtype[39m=[32m"text"[39m
+                    [33mvalue[39m=[32m""[39m
+                  [36m/>[39m
+                [36m</div>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"filter-group"[39m
+                [36m>[39m
+                  [36m<label[39m
+                    [33mclass[39m=[32m"filter-label"[39m
+                  [36m>[39m
+                    [0mCategory[0m
+                  [36m</label>[39m
+                  [36m<select[39m
+                    [33mclass[39m=[32m"form-control"[39m
+                    [33mname[39m=[32m"categoryId"[39m
+                  [36m>[39m
+                    [36m<option[39m
+                      [33mvalue[39m=[32m""[39m
+                    [36m>[39m
+                      [0mAll Categories[0m
+                    [36m</option>[39m
+                  [36m</select>[39m
+                [36m</div>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"filter-group"[39m
+                [36m>[39m
+                  [36m<label[39m
+                    [33mclass[39m=[32m"filter-label"[39m
+                  [36m>[39m
+                    [0mPrice Range[0m
+                  [36m</label>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"price-inputs"[39m
+                  [36m>[39m
+                    [36m<input[39m
+                      [33mclass[39m=[32m"form-control"[39m
+                      [33mmin[39m=[32m"0"[39m
+                      [33mname[39m=[32m"minPrice"[39m
+                      [33mplaceholder[39m=[32m"Min"[39m
+                      [33mstep[39m=[32m"0.01"[39m
+                      [33mtype[39m=[32m"number"[39m
+                      [33mvalue[39m=[32m""[39m
+                    [36m/>[39m
+                    [36m<span[39m
+                      [33mclass[39m=[32m"price-separator"[39m
+                    [36m>[39m
+                      [0mto[0m
+                    [36m</span>[39m
+                    [36m<input[39m
+                      [33mclass[39m=[32m"form-control"[39m
+                      [33mmin[39m=[32m"0"[39m
+                      [33mname[39m=[32m"maxPrice"[39m
+                      [33mplaceholder[39m=[32m"Max"[39m
+                      [33mstep[39m=[32m"0.01"[39m
+                      [33mtype[39m=[32m"number"[39m
+                      [33mvalue[39m=[32m""[39m
+                    [36m/>[39m
+                  [36m</div>[39m
+                [36m</div>[39m
+                [36m<button[39m
+                  [33mclass[39m=[32m"btn btn-primary btn-block"[39m
+                  [33mtype[39m=[32m"submit"[39m
+                [36m>[39m
+                  [0mApply Filters[0m
+                [36m</button>[39m
+                [36m<button[39m
+                  [33mclass[39m=[32m"btn btn-secondary btn-block"[39m
+                  [33mtype[39m=[32m"button"[39m
+                [36m>[39m
+                  [0mClear Filters[0m
+                [36m</button>[39m
+              [36m</form>[39m
+            [36m</aside>[39m
+            [36m<main[39m
+              [33mclass[39m=[32m"shop-main"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"shop-header"[39m
+              [36m>[39m
+                [36m<h1>[39m
+                  [0mShop All Products[0m
+                [36m</h1>[39m
+                [36m<p[39m
+                  [33mclass[39m=[32m"products-count"[39m
+                [36m>[39m
+                  [0mLoading...[0m
+                [36m</p>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"loading-spinner"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"spinner"[39m
+                [36m/>[39m
+              [36m</div>[39m
+            [36m</main>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</body>[39m
+
+      94 |     test('Week11_Day1_test1_shop_renders_filters_heading', () => {
+      95 |         render(<MemoryRouter><Shop /></MemoryRouter>);
+    > 96 |         expect(screen.getByText(/Filters/i)).toBeInTheDocument();
+         |                       ^
+      97 |     });
+      98 |
+      99 |     test('Week11_Day1_test2_shop_renders_search_input', () => {
+
+      at Object.getElementError (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/config.js:37:19)
+      at getElementError (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:20:35)
+      at getMultipleElementsFoundError (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:23:10)
+      at node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:55:13
+      at node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+      at Object.getByText (src/tests/Week11Day1.test.js:96:23)
+
+  console.error
+    Failed to fetch notifications: TypeError: _notificationService.notificationService.getUnreadNotifications is not a function
+        at getUnreadNotifications (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:30:37)
+        at Generator.call (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1)
+        at Generator._invoke [as next] (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1)
+        at asyncGeneratorStep (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1)
+        at asyncGeneratorStep (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1)
+        at _next (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1)
+        at new Promise (<anonymous>)
+        at /home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:2:1
+        at apply (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:24:29)
+        at fetchNotifications (/home/coder/project/workspace/reactapp/src/components/common/NotificationBell.jsx:17:13)
+        at commitHookEffectListMount (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+        at commitPassiveMountOnFiber (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+        at commitPassiveMountEffects_complete (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+        at commitPassiveMountEffects_begin (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+        at commitPassiveMountEffects (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+        at flushPassiveEffectsImpl (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+        at flushPassiveEffects (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+        at /home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom.development.js:26808:9
+        at flushActQueue (/home/coder/project/workspace/reactapp/node_modules/react/cjs/react.development.js:2667:24)
+        at act (/home/coder/project/workspace/reactapp/node_modules/react/cjs/react.development.js:2582:11)
+        at actWithWarning (/home/coder/project/workspace/reactapp/node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+        at /home/coder/project/workspace/reactapp/node_modules/@testing-library/react/dist/act-compat.js:63:25
+        at renderRoot (/home/coder/project/workspace/reactapp/node_modules/@testing-library/react/dist/pure.js:159:26)
+        at render (/home/coder/project/workspace/reactapp/node_modules/@testing-library/react/dist/pure.js:246:10)
+        at Object.<anonymous> (/home/coder/project/workspace/reactapp/src/tests/Week12Day2.test.js:164:15)
+        at Promise.then.completed (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/utils.js:298:28)
+        at new Promise (<anonymous>)
+        at callAsyncCircusFn (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/utils.js:231:10)
+        at _callCircusTest (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/run.js:316:40)
+        at processTicksAndRejections (node:internal/process/task_queues:95:5)
+        at _runTest (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/run.js:252:3)
+        at _runTestsForDescribeBlock (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/run.js:126:9)
+        at _runTestsForDescribeBlock (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/run.js:121:9)
+        at run (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/run.js:71:3)
+        at runAndTransformResultsToJestFormat (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:122:21)
+        at jestAdapter (/home/coder/project/workspace/reactapp/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:79:19)
+        at runTestInternal (/home/coder/project/workspace/reactapp/node_modules/jest-runner/build/runTest.js:367:16)
+        at runTest (/home/coder/project/workspace/reactapp/node_modules/jest-runner/build/runTest.js:444:34)
+        at Object.worker (/home/coder/project/workspace/reactapp/node_modules/jest-runner/build/testWorker.js:106:12)
+
+      34 |             setUnreadCount(unreadNotifs.length);
+      35 |         } catch (error) {
+    > 36 |             console.error('Failed to fetch notifications:', error);
+         |                     ^
+      37 |         }
+      38 |     };
+      39 |
+
+      at error (src/components/common/NotificationBell.jsx:36:21)
+      at Generator.call (src/components/common/NotificationBell.jsx:2:1)
+      at Generator._invoke [as next] (src/components/common/NotificationBell.jsx:2:1)
+      at asyncGeneratorStep (src/components/common/NotificationBell.jsx:2:1)
+      at asyncGeneratorStep (src/components/common/NotificationBell.jsx:2:1)
+      at _next (src/components/common/NotificationBell.jsx:2:1)
+      at src/components/common/NotificationBell.jsx:2:1
+      at apply (src/components/common/NotificationBell.jsx:24:29)
+      at fetchNotifications (src/components/common/NotificationBell.jsx:17:13)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week12Day2.test.js:164:15)
+
+FAIL src/tests/Week12Day2.test.js (5.409 s)
+  Week 12 Day 2 - Redux Toolkit Core (Navbar Component Tests)
+    ✓ Week12_Day2__test1_navbar_renders_marketplace_brand (408 ms)
+    ✓ Week12_Day2__test2_navbar_renders_home_link (206 ms)
+    ✓ Week12_Day2__test3_navbar_renders_shop_link (97 ms)
+    ✕ Week12_Day2__test4_navbar_shows_customer_links_when_user_is_customer (202 ms)
+    ✓ Week12_Day2__test5_navbar_shows_admin_panel_link_when_user_is_admin (89 ms)
+    ✓ Week12_Day2__test6_navbar_shows_seller_panel_link_when_user_is_seller (16 ms)
+    ✓ Week12_Day2__test7_navbar_hides_role_links_when_user_is_null (6 ms)
+
+  ● Week 12 Day 2 - Redux Toolkit Core (Navbar Component Tests) › Week12_Day2__test4_navbar_shows_customer_links_when_user_is_customer
+
+    TestingLibraryElementError: Found multiple elements with the text: /Orders/i
+
+    Here are the matching elements:
+
+    Ignored nodes: comments, script, style
+    [36m<a[39m
+      [33mclass[39m=[32m"nav-link"[39m
+      [33mhref[39m=[32m"/orders"[39m
+    [36m>[39m
+      [0m📦 Orders[0m
+    [36m</a>[39m
+
+    Ignored nodes: comments, script, style
+    [36m<a[39m
+      [33mclass[39m=[32m"dropdown-item"[39m
+      [33mhref[39m=[32m"/orders"[39m
+    [36m>[39m
+      [0mMy Orders[0m
+    [36m</a>[39m
+
+    (If this is intentional, then use the `*AllBy*` variant of the query (like `queryAllByText`, `getAllByText`, or `findAllByText`)).
+
+    Ignored nodes: comments, script, style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<nav[39m
+          [33mclass[39m=[32m"navbar glass"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"navbar-container"[39m
+          [36m>[39m
+            [36m<a[39m
+              [33mclass[39m=[32m"navbar-brand"[39m
+              [33mhref[39m=[32m"/"[39m
+            [36m>[39m
+              [0m🛍️ [0m
+              [36m<span>[39m
+                [0mMarketPlace[0m
+              [36m</span>[39m
+            [36m</a>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"navbar-menu"[39m
+            [36m>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"nav-link"[39m
+                [33mhref[39m=[32m"/"[39m
+              [36m>[39m
+                [0mHome[0m
+              [36m</a>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"nav-link"[39m
+                [33mhref[39m=[32m"/shop"[39m
+              [36m>[39m
+                [0mShop[0m
+              [36m</a>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"nav-link"[39m
+                [33mhref[39m=[32m"/wishlist"[39m
+              [36m>[39m
+                [0m❤️ Wishlist[0m
+              [36m</a>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"nav-link cart-link"[39m
+                [33mhref[39m=[32m"/cart"[39m
+              [36m>[39m
+                [0m🛒 Cart[0m
+              [36m</a>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"nav-link"[39m
+                [33mhref[39m=[32m"/orders"[39m
+              [36m>[39m
+                [0m📦 Orders[0m
+              [36m</a>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"notification-bell-container"[39m
+              [36m>[39m
+                [36m<button[39m
+                  [33mclass[39m=[32m"notification-bell-btn"[39m
+                  [33mtitle[39m=[32m"Notifications"[39m
+                [36m>[39m
+                  [0m🔔[0m
+                [36m</button>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"nav-user-menu"[39m
+              [36m>[39m
+                [36m<button[39m
+                  [33mclass[39m=[32m"nav-user-btn"[39m
+                [36m>[39m
+                  [0m👤 [0m
+                  [0mJohn[0m
+                [36m</button>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"user-dropdown"[39m
+                [36m>[39m
+                  [36m<a[39m
+                    [33mclass[39m=[32m"dropdown-item"[39m
+                    [33mhref[39m=[32m"/profile"[39m
+                  [36m>[39m
+                    [0mProfile[0m
+                  [36m</a>[39m
+                  [36m<a[39m
+                    [33mclass[39m=[32m"dropdown-item"[39m
+                    [33mhref[39m=[32m"/orders"[39m
+                  [36m>[39m
+                    [0mMy Orders[0m
+                  [36m</a>[39m
+                  [36m<button[39m
+                    [33mclass[39m=[32m"dropdown-item logout"[39m
+                  [36m>[39m
+                    [0mLogout[0m
+                  [36m</button>[39m
+                [36m</div>[39m
+              [36m</div>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</nav>[39m
+      [36m</div>[39m
+    [36m</body>[39m
+
+      119 |         expect(screen.getByText(/Wishlist/i)).toBeInTheDocument();
+      120 |         expect(screen.getByText(/Cart/i)).toBeInTheDocument();
+    > 121 |         expect(screen.getByText(/Orders/i)).toBeInTheDocument();
+          |                       ^
+      122 |     });
+      123 |
+      124 |     test('Week12_Day2__test5_navbar_shows_admin_panel_link_when_user_is_admin', () => {
+
+      at Object.getElementError (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/config.js:37:19)
+      at getElementError (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:20:35)
+      at getMultipleElementsFoundError (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:23:10)
+      at node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:55:13
+      at node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+      at Object.getByText (src/tests/Week12Day2.test.js:121:23)
+
+PASS src/tests/Week12Day4.test.js (5.483 s)
+  Week 12 Day 4 - Forms, Validation & Authentication
+    ✓ Week12_Day4__test1_login_renders_register_link_for_new_users (476 ms)
+    ✓ Week12_Day4__test2_login_username_and_password_are_required_inputs (12 ms)
+    ✓ Week12_Day4__test3_login_password_input_has_type_password (8 ms)
+    ✓ Week12_Day4__test4_login_button_shows_logging_in_when_loading (204 ms)
+    ✓ Week12_Day4__test5_register_has_role_selection_dropdown (186 ms)
+    ✓ Week12_Day4__test6_register_has_login_link_for_existing_users (86 ms)
+    ✓ Week12_Day4__test7_register_password_inputs_have_type_password (9 ms)
+
+  console.log
+    []
+
+      at log (src/pages/OrdersPage.jsx:34:21)
+
+FAIL src/tests/Week12Day3.test.js (6.129 s)
+  Week 12 Day 3 - Async State & Modern Data Patterns
+    ✓ Week12_Day3__test1_cartpage_shows_subtotal_in_order_summary (487 ms)
+    ✓ Week12_Day3__test2_cartpage_shows_tax_in_order_summary (13 ms)
+    ✓ Week12_Day3__test3_cartpage_shows_proceed_to_checkout_button (10 ms)
+    ✕ Week12_Day3__test4_orderspage_fetches_and_renders_order_details (1095 ms)
+    ✓ Week12_Day3__test5_checkoutpage_renders_payment_method_label (8 ms)
+    ✓ Week12_Day3__test6_checkoutpage_renders_place_order_button (68 ms)
+    ✓ Week12_Day3__test7_cartpage_shows_product_name_in_cart_items (7 ms)
+
+  ● Week 12 Day 3 - Async State & Modern Data Patterns › Week12_Day3__test4_orderspage_fetches_and_renders_order_details
+
+    Found multiple elements with the text: /Order/i
+
+    Here are the matching elements:
+
+    Ignored nodes: comments, script, style
+    [36m<h1>[39m
+      [0m📦 [0m
+      [0mMy Orders[0m
+    [36m</h1>[39m
+
+    Ignored nodes: comments, script, style
+    [36m<p>[39m
+      [0m1[0m
+      [0m order(s) found[0m
+    [36m</p>[39m
+
+    Ignored nodes: comments, script, style
+    [36m<strong>[39m
+      [0mOrder #[0m
+      [0m1[0m
+    [36m</strong>[39m
+
+    (If this is intentional, then use the `*AllBy*` variant of the query (like `queryAllByText`, `getAllByText`, or `findAllByText`)).
+
+    Ignored nodes: comments, script, style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"orders-page"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"orders-container"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"orders-header glass"[39m
+            [36m>[39m
+              [36m<h1>[39m
+                [0m📦 [0m
+                [0mMy Orders[0m
+              [36m</h1>[39m
+              [36m<p>[39m
+                [0m1[0m
+                [0m order(s) found[0m
+              [36m</p>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"orders-grid"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"orders-list glass"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"order-card "[39m
+                [36m>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"order-header"[39m
+                  [36m>[39m
+                    [36m<div[39m
+                      [33mclass[39m=[32m"order-id"[39m
+                    [36m>[39m
+                      [36m<strong>[39m
+                        [0mOrder #[0m
+                        [0m1[0m
+                      [36m</strong>[39m
+                      [36m<span[39m
+                        [33mclass[39m=[32m"badge badge-secondary"[39m
+                      [36m>[39m
+                        [0m📋[0m
+                        [0m [0m
+                        [0mUNKNOWN (PENDING)[0m
+                      [36m</span>[39m
+                    [36m</div>[39m
+                    [36m<div[39m
+                      [33mclass[39m=[32m"order-date"[39m
+                    [36m>[39m
+                      [0mJanuary 1, 2024 at 12:00 AM[0m
+                    [36m</div>[39m
+                  [36m</div>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"order-info"[39m
+                  [36m>[39m
+                    [36m<div[39m
+                      [33mclass[39m=[32m"order-total"[39m
+                    [36m>[39m
+                      [0mTotal: [0m
+                      [36m<strong>[39m
+                        [0m$[0m
+                        [0m150.00[0m
+                      [36m</strong>[39m
+                    [36m</div>[39m
+                  [36m</div>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"order-actions"[39m
+                  [36m>[39m
+                    [36m<button[39m
+                      [33mclass[39m=[32m"btn btn-sm btn-secondary"[39m
+                    [36m>[39m
+                      [0mView Details →[0m
+                    [36m</button>[39m
+                  [36m</div>[39m
+                [36m</div>[39m
+              [36m</div>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</body>[39m
+
+      202 |     test('Week12_Day3__test4_orderspage_fetches_and_renders_order_details', async () => {
+      203 |         render(<MemoryRouter><OrdersPage /></MemoryRouter>);
+    > 204 |         await waitFor(() => {
+          |                      ^
+      205 |             // After async fetch, orders page renders — check for order status text or heading
+      206 |             expect(screen.getByText(/Order/i)).toBeInTheDocument();
+      207 |         });
+
+      at waitForWrapper (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/wait-for.js:166:27)
+      at src/tests/Week12Day3.test.js:204:22
+      at Generator.call (src/tests/Week12Day3.test.js:2:1)
+      at Generator._invoke [as next] (src/tests/Week12Day3.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week12Day3.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week12Day3.test.js:2:1)
+      at _next (src/tests/Week12Day3.test.js:2:1)
+      at Object.<anonymous> (src/tests/Week12Day3.test.js:2:1)
+
+  console.error
+    Warning: `ReactDOMTestUtils.act` is deprecated in favor of `React.act`. Import `act` from `react` instead of `react-dom/test-utils`. See https://react.dev/warnings/react-dom-test-utils for more info.
+
+      90 |
+      91 |     test('Week11_Day4__test1_cartpage_shows_please_login_when_no_user', () => {
+    > 92 |         render(<MemoryRouter><CartPage /></MemoryRouter>);
+         |               ^
+      93 |         expect(screen.getByText(/Please Login/i)).toBeInTheDocument();
+      94 |     });
+      95 |
+
+      at printWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:71:30)
+      at error (node_modules/react-dom/cjs/react-dom-test-utils.development.js:45:7)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1736:7)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week11Day4.test.js:92:15)
+
+  console.error
+    Warning: `ReactDOMTestUtils.act` is deprecated in favor of `React.act`. Import `act` from `react` instead of `react-dom/test-utils`. See https://react.dev/warnings/react-dom-test-utils for more info.
+
+      89 |             isCustomer: jest.fn(() => false)
+      90 |         };
+    > 91 |         render(
+         |               ^
+      92 |             <AuthContext.Provider value={loadingAuth}>
+      93 |                 <MemoryRouter>
+      94 |                     <ProtectedRoute allowedRoles={[2]}>
+
+      at printWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:71:30)
+      at error (node_modules/react-dom/cjs/react-dom-test-utils.development.js:45:7)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1736:7)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week11Day5.test.js:91:15)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+
+      90 |
+      91 |     test('Week11_Day4__test1_cartpage_shows_please_login_when_no_user', () => {
+    > 92 |         render(<MemoryRouter><CartPage /></MemoryRouter>);
+         |               ^
+      93 |         expect(screen.getByText(/Please Login/i)).toBeInTheDocument();
+      94 |     });
+      95 |
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:26:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week11Day4.test.js:92:15)
+
+FAIL src/tests/Week12Day1.test.js
+  ● Test suite failed to run
+
+    TypeError: Cannot read properties of undefined (reading 'interceptors')
+
+      11 |
+      12 | // Request interceptor to add token
+    > 13 | axiosInstance.interceptors.request.use(
+         |               ^
+      14 |     (config) => {
+      15 |         const token = localStorage.getItem('token');
+      16 |         if (token) {
+
+      at Object.interceptors (src/api/axios.config.js:13:15)
+      at Object.require (src/api/productService.js:1:1)
+      at Object.require (src/tests/Week12Day1.test.js:35:1)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+      90 |
+      91 |     test('Week11_Day4__test1_cartpage_shows_please_login_when_no_user', () => {
+    > 92 |         render(<MemoryRouter><CartPage /></MemoryRouter>);
+         |               ^
+      93 |         expect(screen.getByText(/Please Login/i)).toBeInTheDocument();
+      94 |     });
+      95 |
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:37:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week11Day4.test.js:92:15)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+
+      89 |             isCustomer: jest.fn(() => false)
+      90 |         };
+    > 91 |         render(
+         |               ^
+      92 |             <AuthContext.Provider value={loadingAuth}>
+      93 |                 <MemoryRouter>
+      94 |                     <ProtectedRoute allowedRoles={[2]}>
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:26:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week11Day5.test.js:91:15)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+      89 |             isCustomer: jest.fn(() => false)
+      90 |         };
+    > 91 |         render(
+         |               ^
+      92 |             <AuthContext.Provider value={loadingAuth}>
+      93 |                 <MemoryRouter>
+      94 |                     <ProtectedRoute allowedRoles={[2]}>
+
+      at warn (node_modules/react-router/lib/deprecations.ts:9:13)
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:37:5)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/components.tsx:257:25)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom.development.js:23189:26)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom.development.js:24970:11)
+      at commitPassiveMountEffects_complete (node_modules/react-dom/cjs/react-dom.development.js:24930:9)
+      at commitPassiveMountEffects_begin (node_modules/react-dom/cjs/react-dom.development.js:24917:7)
+      at commitPassiveMountEffects (node_modules/react-dom/cjs/react-dom.development.js:24905:3)
+      at flushPassiveEffectsImpl (node_modules/react-dom/cjs/react-dom.development.js:27078:3)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom.development.js:27023:14)
+      at node_modules/react-dom/cjs/react-dom.development.js:26808:9
+      at flushActQueue (node_modules/react/cjs/react.development.js:2667:24)
+      at act (node_modules/react/cjs/react.development.js:2582:11)
+      at actWithWarning (node_modules/react-dom/cjs/react-dom-test-utils.development.js:1740:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:63:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:159:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:246:10)
+      at Object.<anonymous> (src/tests/Week11Day5.test.js:91:15)
+
+  console.log
+    [ 2 ]
+
+      at log (src/components/auth/ProtectedRoute.jsx:19:13)
+
+  console.log
+    [ 2 ]
+
+      at log (src/components/auth/ProtectedRoute.jsx:19:13)
+
+  console.log
+    undefined
+
+      at log (src/components/auth/ProtectedRoute.jsx:19:13)
+
+PASS src/tests/Week11Day5.test.js
+  Week 11 Day 5 - Routing & Architecture
+    ✓ Week11_Day5__test1_protectedroute_shows_loading_spinner_when_auth_loading (94 ms)
+    ✓ Week11_Day5__test2_protectedroute_redirects_to_login_when_no_user (10 ms)
+    ✓ Week11_Day5__test3_protectedroute_shows_access_denied_for_wrong_role (8 ms)
+    ✓ Week11_Day5__test4_protectedroute_renders_children_for_allowed_role (4 ms)
+    ✓ Week11_Day5__test5_protectedroute_renders_children_when_no_role_restriction (3 ms)
+
+PASS src/tests/Week11Day4.test.js
+  Week 11 Day 4 - Advanced State & Performance Hooks
+    ✓ Week11_Day4__test1_cartpage_shows_please_login_when_no_user (92 ms)
+    ✓ Week11_Day4__test2_cartpage_shows_go_to_login_button_when_no_user (32 ms)
+    ✓ Week11_Day4__test3_cartpage_shows_empty_cart_when_user_has_no_items (4 ms)
+    ✓ Week11_Day4__test4_cartpage_renders_shopping_cart_heading_with_items (10 ms)
+    ✓ Week11_Day4__test5_profilepage_renders_addresses_tab (12 ms)
+    ✓ Week11_Day4__test6_profilepage_switches_to_password_tab_on_click (12 ms)
+    ✓ Week11_Day4__test7_cartpage_shows_order_summary_with_items (22 ms)
+
+FAIL src/tests/Week11Day3.test.js (7.025 s)
+  Week 11 Day 3 - Side Effects & Lifecycle Concepts
+    ✕ Week11_Day3__test1_orderspage_renders_after_effect_runs (1382 ms)
+    ✓ Week11_Day3__test2_orderspage_shows_no_orders_when_list_is_empty (12 ms)
+    ✓ Week11_Day3__test3_wishlistpage_renders_my_wishlist_heading (6 ms)
+    ✓ Week11_Day3__test4_wishlistpage_shows_empty_wishlist_count (7 ms)
+    ✓ Week11_Day3__test5_profilepage_renders_profile_header (71 ms)
+    ✕ Week11_Day3__test6_profilepage_renders_profile_tab (1009 ms)
+    ✓ Week11_Day3__test7_profilepage_renders_password_tab (7 ms)
+
+  ● Week 11 Day 3 - Side Effects & Lifecycle Concepts › Week11_Day3__test1_orderspage_renders_after_effect_runs
+
+    Found multiple elements with the text: /Orders/i
+
+    Here are the matching elements:
+
+    Ignored nodes: comments, script, style
+    [36m<h1>[39m
+      [0m📦 [0m
+      [0mMy Orders[0m
+    [36m</h1>[39m
+
+    Ignored nodes: comments, script, style
+    [36m<h2>[39m
+      [0mNo Orders Yet[0m
+    [36m</h2>[39m
+
+    Ignored nodes: comments, script, style
+    [36m<p>[39m
+      [0mYou haven't placed any orders yet.[0m
+    [36m</p>[39m
+
+    (If this is intentional, then use the `*AllBy*` variant of the query (like `queryAllByText`, `getAllByText`, or `findAllByText`)).
+
+    Ignored nodes: comments, script, style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"orders-page"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"orders-container"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"orders-header glass"[39m
+            [36m>[39m
+              [36m<h1>[39m
+                [0m📦 [0m
+                [0mMy Orders[0m
+              [36m</h1>[39m
+              [36m<p>[39m
+                [0m0[0m
+                [0m order(s) found[0m
+              [36m</p>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"no-orders glass"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"empty-icon"[39m
+              [36m>[39m
+                [0m📦[0m
+              [36m</div>[39m
+              [36m<h2>[39m
+                [0mNo Orders Yet[0m
+              [36m</h2>[39m
+              [36m<p>[39m
+                [0mYou haven't placed any orders yet.[0m
+              [36m</p>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"btn btn-primary btn-large"[39m
+              [36m>[39m
+                [0mStart Shopping[0m
+              [36m</button>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</body>[39m
+
+      121 |         render(<MemoryRouter><OrdersPage /></MemoryRouter>);
+      122 |         // After useEffect runs and fetches orders (empty array), page should show orders UI
+    > 123 |         await waitFor(() => {
+          |                      ^
+      124 |             expect(screen.getByText(/Orders/i)).toBeInTheDocument();
+      125 |         });
+      126 |     });
+
+      at waitForWrapper (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/wait-for.js:166:27)
+      at src/tests/Week11Day3.test.js:123:22
+      at Generator.call (src/tests/Week11Day3.test.js:2:1)
+      at Generator._invoke [as next] (src/tests/Week11Day3.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week11Day3.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week11Day3.test.js:2:1)
+      at _next (src/tests/Week11Day3.test.js:2:1)
+      at Object.<anonymous> (src/tests/Week11Day3.test.js:2:1)
+
+  ● Week 11 Day 3 - Side Effects & Lifecycle Concepts › Week11_Day3__test6_profilepage_renders_profile_tab
+
+    Found multiple elements with the text: /Profile/i
+
+    Here are the matching elements:
+
+    Ignored nodes: comments, script, style
+    [36m<button[39m
+      [33mclass[39m=[32m"tab-btn active"[39m
+    [36m>[39m
+      [0m👤 Profile[0m
+    [36m</button>[39m
+
+    Ignored nodes: comments, script, style
+    [36m<h2>[39m
+      [0mEdit Profile[0m
+    [36m</h2>[39m
+
+    Ignored nodes: comments, script, style
+    [36m<button[39m
+      [33mclass[39m=[32m"btn btn-primary btn-large"[39m
+      [33mtype[39m=[32m"submit"[39m
+    [36m>[39m
+      [0mUpdate Profile[0m
+    [36m</button>[39m
+
+    (If this is intentional, then use the `*AllBy*` variant of the query (like `queryAllByText`, `getAllByText`, or `findAllByText`)).
+
+    Ignored nodes: comments, script, style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"profile-page"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"profile-container"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"profile-header glass"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"user-avatar"[39m
+              [36m>[39m
+                [0mJ[0m
+                [0mD[0m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"user-info"[39m
+              [36m>[39m
+                [36m<h1>[39m
+                  [0mJohn[0m
+                  [0m [0m
+                  [0mDoe[0m
+                [36m</h1>[39m
+                [36m<p />[39m
+                [36m<span[39m
+                  [33mclass[39m=[32m"role-badge badge badge-primary"[39m
+                [36m>[39m
+                  [0mCUSTOMER[0m
+                [36m</span>[39m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"profile-tabs glass"[39m
+            [36m>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"tab-btn active"[39m
+              [36m>[39m
+                [0m👤 Profile[0m
+              [36m</button>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"tab-btn "[39m
+              [36m>[39m
+                [0m🔒 Password[0m
+              [36m</button>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"tab-btn "[39m
+              [36m>[39m
+                [0m📍 Addresses[0m
+              [36m</button>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"profile-content glass"[39m
+            [36m>[39m
+              [36m<form[39m
+                [33mclass[39m=[32m"profile-form"[39m
+              [36m>[39m
+                [36m<h2>[39m
+                  [0mEdit Profile[0m
+                [36m</h2>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"form-row"[39m
+                [36m>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"form-group"[39m
+                  [36m>[39m
+                    [36m<label[39m
+                      [33mclass[39m=[32m"form-label"[39m
+                    [36m>[39m
+                      [0mFirst Name[0m
+                    [36m</label>[39m
+                    [36m<input[39m
+                      [33mclass[39m=[32m"form-control"[39m
+                      [33mrequired[39m=[32m""[39m
+                      [33mtype[39m=[32m"text"[39m
+                      [33mvalue[39m=[32m"John"[39m
+                    [36m/>[39m
+                  [36m</div>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"form-group"[39m
+                  [36m>[39m
+                    [36m<label[39m
+                      [33mclass[39m=[32m"form-label"[39m
+                    [36m>[39m
+                      [0mLast Name[0m
+                    [36m</label>[39m
+                    [36m<input[39m
+                      [33mclass[39m=[32m"form-control"[39m
+                      [33mrequired[39m=[32m""[39m
+                      [33mtype[39m=[32m"text"[39m
+                      [33mvalue[39m=[32m"Doe"[39m
+                    [36m/>[39m
+                  [36m</div>[39m
+                [36m</div>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"form-group"[39m
+                [36m>[39m
+                  [36m<label[39m
+                    [33mclass[39m=[32m"form-label"[39m
+                  [36m>[39m
+                    [0mEmail[0m
+                  [36m</label>[39m
+                  [36m<input[39m
+                    [33mclass[39m=[32m"form-control"[39m
+                    [33mrequired[39m=[32m""[39m
+                    [33mtype[39m=[32m"email"[39m
+                    [33mvalue[39m=[32m""[39m
+                  [36m/>[39m
+                [36m</div>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"form-group"[39m
+                [36m>[39m
+                  [36m<label[39m
+                    [33mclass[39m=[32m"form-label"[39m
+                  [36m>[39m
+                    [0mPhone[0m
+                  [36m</label>[39m
+                  [36m<input[39m
+                    [33mclass[39m=[32m"form-control"[39m
+                    [33mtype[39m=[32m"tel"[39m
+                    [33mvalue[39m=[32m""[39m
+                  [36m/>[39m
+                [36m</div>[39m
+                [36m<button[39m
+                  [33mclass[39m=[32m"btn btn-primary btn-large"[39m
+                  [33mtype[39m=[32m"submit"[39m
+                [36m>[39m
+                  [0mUpdate Profile[0m
+                [36m</button>[39m
+              [36m</form>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</body>[39m
+
+      157 |     test('Week11_Day3__test6_profilepage_renders_profile_tab', async () => {
+      158 |         render(<MemoryRouter><ProfilePage /></MemoryRouter>);
+    > 159 |         await waitFor(() => {
+          |                      ^
+      160 |             expect(screen.getByText(/Profile/i)).toBeInTheDocument();
+      161 |         });
+      162 |     });
+
+      at waitForWrapper (node_modules/@testing-library/react/node_modules/@testing-library/dom/dist/wait-for.js:166:27)
+      at src/tests/Week11Day3.test.js:159:22
+      at Generator.call (src/tests/Week11Day3.test.js:2:1)
+      at Generator._invoke [as next] (src/tests/Week11Day3.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week11Day3.test.js:2:1)
+      at asyncGeneratorStep (src/tests/Week11Day3.test.js:2:1)
+      at _next (src/tests/Week11Day3.test.js:2:1)
+      at Object.<anonymous> (src/tests/Week11Day3.test.js:2:1)
+
+Test Suites: 6 failed, 4 passed, 10 total
+Tests:       6 failed, 55 passed, 61 total
+Snapshots:   0 total
+Time:        9.197 s
+Ran all test suites matching /src\/tests/i.

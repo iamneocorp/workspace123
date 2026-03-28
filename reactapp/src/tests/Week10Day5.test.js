@@ -112,7 +112,7 @@ describe('Week 10 Day 5 - React Foundations', () => {
         // });
     });
 
-    test('Week10_Day5_test6_productcard_renders_product_name', () => {
+    test('Week10_Day5_test6_productcard_renders_product_name',async () => {
         const mockProduct = {
             id: 1,
             name: 'Test Laptop',
@@ -122,10 +122,10 @@ describe('Week 10 Day 5 - React Foundations', () => {
             stockQuantity: 5
         };
         render(<MemoryRouter><ProductCard product={mockProduct} /></MemoryRouter>);
-        expect( screen.findByText('Test Laptop')).toBeInTheDocument();
+        expect( await screen.findByText('Test Laptop')).toBeInTheDocument();
     });
 
-    test('Week10_Day5_test7_productcard_renders_formatted_price', () => {
+    test('Week10_Day5_test7_productcard_renders_formatted_price', async () => {
         const mockProduct = {
             id: 1,
             name: 'Test Laptop',
@@ -135,7 +135,7 @@ describe('Week 10 Day 5 - React Foundations', () => {
             stockQuantity: 5
         };
         render(<MemoryRouter><ProductCard product={mockProduct} /></MemoryRouter>);
-        expect( screen.findByText('$999.99')).toBeInTheDocument();
+        expect( await screen.findByText('$999.99')).toBeInTheDocument();
     });
 
 });

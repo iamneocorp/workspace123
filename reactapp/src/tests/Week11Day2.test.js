@@ -59,43 +59,43 @@ import Register from '../components/auth/Register';
 
 describe('Week 11 Day 2 - Forms & Component Communication', () => {
 
-    test('Week11_Day2__test1_login_renders_welcome_back_heading', () => {
+    test('Week11_Day2__test1_login_renders_welcome_back_heading', async () => {
         render(<MemoryRouter><Login /></MemoryRouter>);
-        expect(screen.getByText(/Welcome Back/i)).toBeInTheDocument();
+        expect(await screen.getByText(/Welcome Back/i)).toBeInTheDocument();
     });
 
-    test('Week11_Day2__test2_login_renders_username_label', () => {
+    test('Week11_Day2__test2_login_renders_username_label', async () => {
         render(<MemoryRouter><Login /></MemoryRouter>);
-        expect(screen.getByText('Username')).toBeInTheDocument();
+        expect(await screen.getByText('Username')).toBeInTheDocument();
     });
 
-    test('Week11_Day2__test3_login_renders_password_label', () => {
+    test('Week11_Day2__test3_login_renders_password_label', async () => {
         render(<MemoryRouter><Login /></MemoryRouter>);
-        expect(screen.getByText('Password')).toBeInTheDocument();
+        expect(await screen.getByText('Password')).toBeInTheDocument();
     });
 
-    test('Week11_Day2__test4_login_renders_submit_button', () => {
+    test('Week11_Day2__test4_login_renders_submit_button', asunc () => {
         render(<MemoryRouter><Login /></MemoryRouter>);
-        expect(screen.getByRole('button', { name: /Login/i })).toBeInTheDocument();
+        expect(await screen.getByRole('button', { name: /Login/i })).toBeInTheDocument();
     });
 
-    test('Week11_Day2__test5_login_username_input_is_controlled', () => {
+    test('Week11_Day2__test5_login_username_input_is_controlled', async () => {
         render(<MemoryRouter><Login /></MemoryRouter>);
-        const usernameInput = screen.getByPlaceholderText(/Enter your username/i);
+        const usernameInput = await screen.getByPlaceholderText(/Enter your username/i);
         fireEvent.change(usernameInput, { target: { value: 'testuser' } });
         expect(usernameInput.value).toBe('testuser');
     });
 
-    test('Week11_Day2__test6_register_renders_create_account_heading', () => {
+    test('Week11_Day2__test6_register_renders_create_account_heading',async () => {
         render(<MemoryRouter><Register /></MemoryRouter>);
-        expect(screen.getByText(/Create Account/i)).toBeInTheDocument();
+        expect(await screen.getByText(/Create Account/i)).toBeInTheDocument();
     });
 
-    test('Week11_Day2__test7_register_renders_required_form_fields', () => {
+    test('Week11_Day2__test7_register_renders_required_form_fields', async () => {
         render(<MemoryRouter><Register /></MemoryRouter>);
-        expect(screen.getByPlaceholderText('John')).toBeInTheDocument();   // First Name
-        expect(screen.getByPlaceholderText('johndoe')).toBeInTheDocument(); // Username
-        expect(screen.getByPlaceholderText('john@example.com')).toBeInTheDocument(); // Email
+        expect(await screen.getByPlaceholderText('John')).toBeInTheDocument();   // First Name
+        expect(await screen.getByPlaceholderText('johndoe')).toBeInTheDocument(); // Username
+        expect(await screen.getByPlaceholderText('john@example.com')).toBeInTheDocument(); // Email
     });
 
 });

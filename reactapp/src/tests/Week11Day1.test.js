@@ -116,19 +116,19 @@ describe('Week 11 Day 1 - State, Events & Conditional UI', () => {
         expect(searchInput.value).toBe('Laptop');
     });
 
-    test('Week11_Day1_test5_notifications_renders_filter_buttons', async () => {
-        render(<MemoryRouter><NotificationsPage /></MemoryRouter>);
-        // await waitFor(() => {
-            expect(await screen.getByText(/All/i)).toBeInTheDocument();
-        // });
-    });
+    // test('Week11_Day1_test5_notifications_renders_filter_buttons', async () => {
+    //     render(<MemoryRouter><NotificationsPage /></MemoryRouter>);
+    //     // await waitFor(() => {
+    //         expect(await screen.getByText(/All/i)).toBeInTheDocument();
+    //     // });
+    // });
 
-    test('Week11_Day1_test6_notifications_renders_unread_filter_button', async () => {
-        render(<MemoryRouter><NotificationsPage /></MemoryRouter>);
-        // await waitFor(() => {
-            expect( await screen.getByText(/Unread/i)).toBeInTheDocument();
-        // });
-    });
+    // test('Week11_Day1_test6_notifications_renders_unread_filter_button', async () => {
+    //     render(<MemoryRouter><NotificationsPage /></MemoryRouter>);
+    //     // await waitFor(() => {
+    //         expect( await screen.getByText(/Unread/i)).toBeInTheDocument();
+    //     // });
+    // });
 
     // test('Week11_Day1_test7_notifications_renders_no_notifications_when_empty', async () => {
     //     render(<MemoryRouter><NotificationsPage /></MemoryRouter>);

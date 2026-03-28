@@ -61,7 +61,7 @@ describe('Week 11 Day 2 - Forms & Component Communication', () => {
 
     test('Week11_Day2__test1_login_renders_welcome_back_heading', async () => {
         render(<MemoryRouter><Login /></MemoryRouter>);
-        expect(await screen.getByText(/Welcome Back/i)).toBeInTheDocument();
+        expect(await screen.findByText(/Welcome Back/i)).toBeInTheDocument();
     });
 
     test('Week11_Day2__test2_login_renders_username_label', async () => {

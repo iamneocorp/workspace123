@@ -101,7 +101,7 @@ describe('Week 11 Day 5 - Routing & Architecture', () => {
         expect(spinner).toBeInTheDocument();
     });
 
-    test('Week11_Day5__test2_protectedroute_redirects_to_login_when_no_user', () => {
+    test('Week11_Day5__test2_protectedroute_redirects_to_login_when_no_user', async() => {
         const noUser = {
             user: null,
             loading: false,
@@ -127,10 +127,10 @@ describe('Week 11 Day 5 - Routing & Architecture', () => {
             </AuthContext.Provider>
         );
         // When user is null, ProtectedRoute navigates to /login
-        expect(screen.getByText('Login Page')).toBeInTheDocument();
+        expect(await screen.findByText('Login Page')).toBeInTheDocument();
     });
 
-    test('Week11_Day5__test3_protectedroute_shows_access_denied_for_wrong_role', () => {
+    test('Week11_Day5__test3_protectedroute_shows_access_denied_for_wrong_role',async () => {
         const adminUser = {
             user: { id: 1, role: 0, firstName: 'Admin' },
             loading: false,
@@ -147,10 +147,10 @@ describe('Week 11 Day 5 - Routing & Architecture', () => {
                 </MemoryRouter>
             </AuthContext.Provider>
         );
-        expect(screen.getByText(/Access Denied/i)).toBeInTheDocument();
+        expect(await screen.findByText(/Access Denied/i)).toBeInTheDocument();
     });
 
-    test('Week11_Day5__test4_protectedroute_renders_children_for_allowed_role', () => {
+    test('Week11_Day5__test4_protectedroute_renders_children_for_allowed_role', async() => {
         const customerUser = {
             user: { id: 1, role: 2, firstName: 'John' },
             loading: false,
@@ -167,10 +167,10 @@ describe('Week 11 Day 5 - Routing & Architecture', () => {
                 </MemoryRouter>
             </AuthContext.Provider>
         );
-        expect(screen.getByText('Cart Content Visible')).toBeInTheDocument();
+        expect(await screen.findByText('Cart Content Visible')).toBeInTheDocument();
     });
 
-    test('Week11_Day5__test5_protectedroute_renders_children_when_no_role_restriction', () => {
+    test('Week11_Day5__test5_protectedroute_renders_children_when_no_role_restriction', async() => {
         const loggedInUser = {
             user: { id: 1, role: 2, firstName: 'John' },
             loading: false,
@@ -187,7 +187,7 @@ describe('Week 11 Day 5 - Routing & Architecture', () => {
                 </MemoryRouter>
             </AuthContext.Provider>
         );
-        expect(screen.getByText('Open Protected Content')).toBeInTheDocument();
+        expect(await screen.findByText('Open Protected Content')).toBeInTheDocument();
     });
 
     // test('Week11_Day5__test6_app_routes_render_login_at_login_path', async () => {

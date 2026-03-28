@@ -80,36 +80,36 @@ describe('Week 10 Day 5 - React Foundations', () => {
     test('Week10_Day5_test1_home_renders_welcome_heading', async () => {
         render(<MemoryRouter><Home /></MemoryRouter>);
         // await waitFor(() => {
-            expect(screen.getByText('Welcome to MarketPlace')).toBeInTheDocument();
+            expect(await screen.findByText('Welcome to MarketPlace')).toBeInTheDocument();
         // });
     });
 
     test('Week10_Day5_test2_home_renders_start_shopping_link', async () => {
         render(<MemoryRouter><Home /></MemoryRouter>);
-        await waitFor(() => {
-            expect(screen.getByText(/Start Shopping/i)).toBeInTheDocument();
-        });
+        // await waitFor(() => {
+            expect(await screen.findByText(/Start Shopping/i)).toBeInTheDocument();
+        // });
     });
 
     test('Week10_Day5_test3_home_renders_become_seller_link', async () => {
         render(<MemoryRouter><Home /></MemoryRouter>);
-        await waitFor(() => {
-            expect(screen.getByText(/Become a Seller/i)).toBeInTheDocument();
-        });
+        // await waitFor(() => {
+            expect(await screen.findByText(/Become a Seller/i)).toBeInTheDocument();
+        // });
     });
 
     test('Week10_Day5_test4_home_renders_free_shipping_feature', async () => {
         render(<MemoryRouter><Home /></MemoryRouter>);
-        await waitFor(() => {
-            expect(screen.getByText('Free Shipping')).toBeInTheDocument();
-        });
+        // await waitFor(() => {
+            expect(await screen.findByText('Free Shipping')).toBeInTheDocument();
+        // });
     });
 
     test('Week10_Day5_test5_home_renders_secure_payment_feature', async () => {
         render(<MemoryRouter><Home /></MemoryRouter>);
-        await waitFor(() => {
-            expect(screen.getByText('Secure Payment')).toBeInTheDocument();
-        });
+        // await waitFor(() => {
+            expect(await screen.findByText('Secure Payment')).toBeInTheDocument();
+        // });
     });
 
     test('Week10_Day5_test6_productcard_renders_product_name', () => {
@@ -122,7 +122,7 @@ describe('Week 10 Day 5 - React Foundations', () => {
             stockQuantity: 5
         };
         render(<MemoryRouter><ProductCard product={mockProduct} /></MemoryRouter>);
-        expect(screen.getByText('Test Laptop')).toBeInTheDocument();
+        expect( screen.findByText('Test Laptop')).toBeInTheDocument();
     });
 
     test('Week10_Day5_test7_productcard_renders_formatted_price', () => {
@@ -135,7 +135,7 @@ describe('Week 10 Day 5 - React Foundations', () => {
             stockQuantity: 5
         };
         render(<MemoryRouter><ProductCard product={mockProduct} /></MemoryRouter>);
-        expect(screen.getByText('$999.99')).toBeInTheDocument();
+        expect( screen.findByText('$999.99')).toBeInTheDocument();
     });
 
 });

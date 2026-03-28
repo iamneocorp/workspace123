@@ -1,12 +1,41 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import { productService } from '../api/productService';
+import { categoryService } from '../api/categoryService';
 import ProductCard from '../components/product/ProductCard';
 import './Home.css';
 
 const Home = () => {
     const [featuredProducts, setFeaturedProducts] = useState([]);
     const [categories, setCategories] = useState([]);
+    const [loading, setLoading] = useState(true);
 
+    useEffect(() => {
+        fetchData();
+    }, []);
+
+    const fetchData = async () => {
+        try {
+            const [products, cats] = await Promise.all([
+                productService.getFeaturedProducts(8),
+                categoryService.getAllCategories()
+            ]);
+            setFeaturedProducts(products);
+            setCategories(cats.slice(0, 6));
+        } catch (error) {
+            console.error('Failed to fetch data:', error);
+        } finally {
+            setLoading(false);
+        }
+    };
+
+    if (loading) {
+        return (
+            <div className="loading-spinner">
+                <div className="spinner"></div>
+            </div>
+        );
+    }
 
     return (
         <div className="home-page">

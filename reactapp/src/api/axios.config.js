@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_BASE_URL = process.env.REACT_APP_API_URL || 'https://8080-baaeebabdbae337686939aababaebabetwo.premiumproject.examly.io/api';
+const API_BASE_URL = process.env.REACT_APP_API_URL || 'https://8080-baaeebabdbae345056768adcabaadedbthree.premiumproject.examly.io/api';
 
 const axiosInstance = axios.create({
     baseURL: API_BASE_URL,

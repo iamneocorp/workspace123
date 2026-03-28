@@ -74,7 +74,7 @@ describe('Week 11 Day 2 - Forms & Component Communication', () => {
         expect(await screen.getByText('Password')).toBeInTheDocument();
     });
 
-    test('Week11_Day2__test4_login_renders_submit_button', asunc () => {
+    test('Week11_Day2__test4_login_renders_submit_button', async () => {
         render(<MemoryRouter><Login /></MemoryRouter>);
         expect(await screen.getByRole('button', { name: /Login/i })).toBeInTheDocument();
     });
@@ -88,7 +88,7 @@ describe('Week 11 Day 2 - Forms & Component Communication', () => {
 
     test('Week11_Day2__test6_register_renders_create_account_heading',async () => {
         render(<MemoryRouter><Register /></MemoryRouter>);
-        expect(await screen.getByText(/Create Account/i)).toBeInTheDocument();
+        expect(await screen.getAllByText(/Create Account/i)).toBeInTheDocument();
     });
 
     test('Week11_Day2__test7_register_renders_required_form_fields', async () => {
